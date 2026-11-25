@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
-/* Eigene Farben: ändere sie hier einmal, dann gelten sie überall (Tailwind: bg-brand, text-brand ...) */
+/* Farben für die ruhige Matcha-Ästhetik */
 @theme {
-    --color-brand: #7c3aed;
-    --color-brand-dark: #5b21b6;
+    --color-brand: #5a7d45;
+    --color-brand-dark: #3f6031;
 }
