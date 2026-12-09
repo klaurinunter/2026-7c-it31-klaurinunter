@@ -22,6 +22,10 @@ npm run dev
 * `snippets/` – Referenzlösungen zu jeder Aufgabe (erst selbst versuchen!).
 * `AGENTS.md` – Regeln für KI-Agenten (Antigravity, Cline, Jules, AI Studio).
 
+## SQLite-Datenbank
+
+Beim Start des Backends werden die Drizzle-Migrationen angewendet und die Daten unter `data/app.db` gespeichert. Demodaten aus `data/seed.json` werden nur eingefügt, wenn die Tabelle noch leer ist. Mit `DATABASE_PATH` lässt sich der Speicherort ändern; SQLite-Dateien sind in `.gitignore` ausgeschlossen.
+
 ## Befehle
 
 * `npm run dev` – Entwicklung · `npm test` – Tests · `npm run typecheck` – TypeScript prüfen
